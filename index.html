@@ -6,53 +6,22 @@
   </head>
   <body style="margin: 0px; overflow: hidden;">
     <a-scene embedded arjs>
-      
-      <!-- Default marker -->
-      <a-marker type="pattern" url="assets/pattern-marker.patt">
-        
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <a-entity rotation="-90 0 0">
-            
-            <!-- Main Text -->
-            <a-text value="DANIEL LEE IS AWESOME" 
-                    align="center" 
-                    color="#00FF88" 
-                    scale="2 2 2"
-                    side="double">
-            </a-text>
-
-            <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="DANIEL LEE" 
-                    align="center" 
-                    color="#003311" 
-                    position="0 0 -0.05"
-                    scale="2 2 2"
-                    side="double">
-            </a-text>
-
-          </a-entity>
-          
-        </a-entity>
-
-      </a-marker>
 
       <a-marker type="pattern" url="assets/story01.patt">
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+        <a-entity position="0 0.5 0">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
             <!-- Main Text -->
-            <a-text value="Story1 read." 
+            <a-text value="During the Cold War, human revolutionaries within\n
+an Eastern-European town under Soviet control raid\n
+a refueling supply plane headed for Siberia, and\n
+discover that the American-manufactured goods\n
+inside- furniture, decor, silverware- were sentient\n
+and able to speak fluent Russian." 
                     align="center" 
                     color="#00FF88" 
                     scale="2 2 2"
@@ -60,7 +29,12 @@
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="Story1 read." 
+            <a-text value="During the Cold War, human revolutionaries within\n
+an Eastern-European town under Soviet control raid\n
+a refueling supply plane headed for Siberia, and\n
+discover that the American-manufactured goods\n
+inside- furniture, decor, silverware- were sentient\n
+and able to speak fluent Russian." 
                     align="center" 
                     color="#003311" 
                     position="0 0 -0.05"
@@ -76,15 +50,18 @@
       <a-marker type="pattern" url="assets/story02.patt">
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+        <a-entity position="0 0.5 0">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
             <!-- Main Text -->
-            <a-text value="Story2 read." 
+            <a-text value="Under the assumption that these manufactured aliens,\n
+such as they were, had been en route to be impounded\n
+by the Soviets, the revolutionaries put the objects to\n
+work on missions of espionage and were surprised to\n
+see how effectively they could blend into their\n
+environments.." 
                     align="center" 
                     color="#00FF88" 
                     scale="2 2 2"
@@ -92,7 +69,12 @@
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="Story2 read." 
+            <a-text value="Under the assumption that these manufactured aliens,\n
+such as they were, had been en route to be impounded\n
+by the Soviets, the revolutionaries put the objects to\n
+work on missions of espionage and were surprised to\n
+see how effectively they could blend into their\n
+environments." 
                     align="center" 
                     color="#003311" 
                     position="0 0 -0.05"
@@ -105,18 +87,20 @@
         </a-entity>
 
       </a-marker>
-      <a-marker type="pattern" url="assets/story04.patt">
+      <a-marker type="pattern" url="assets/story03.patt">
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+        <a-entity position="0 0.5 0">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
             <!-- Main Text -->
-            <a-text value="Story4 read" 
+            <a-text value="As the group found greater and greater success\n
+deploying their fellow objects to snoop on state\n
+secrets, they would bond over the historical culture\n
+the revolutionaries once belonged to. They began\n
+to retake their town and expand their numbers." 
                     align="center" 
                     color="#00FF88" 
                     scale="2 2 2"
@@ -124,7 +108,52 @@
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="Story4 read" 
+            <a-text value="As the group found greater and greater success\n
+deploying their fellow objects to snoop on state\n
+secrets, they would bond over the historical culture\n
+the revolutionaries once belonged to. They began\n
+to retake their town and expand their numbers." 
+                    align="center" 
+                    color="#003311" 
+                    position="0 0 -0.05"
+                    scale="2 2 2"
+                    side="double">
+            </a-text>
+
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <a-entity camera></a-entity>
+    </a-scene>
+      <a-marker type="pattern" url="assets/story04.patt">
+        
+        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
+        <a-entity position="0 0.5 0">
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+            
+            <!-- Main Text -->
+            <a-text value="It was then, as the town was on the cusp of liberation,\n
+that they learned that global tensions had dramatically\n
+risen as America had tried to articulate their demand\n
+that the revolutionaries give back the objects before\n
+they spoil their creation to the world. They were stuck." 
+                    align="center" 
+                    color="#00FF88" 
+                    scale="2 2 2"
+                    side="double">
+            </a-text>
+
+            <!-- Shadow Text Layer for 3D depth -->
+            <a-text value="It was then, as the town was on the cusp of liberation,\n
+that they learned that global tensions had dramatically\n
+risen as America had tried to articulate their demand\n
+that the revolutionaries give back the objects before\n
+they spoil their creation to the world. They were stuck." 
                     align="center" 
                     color="#003311" 
                     position="0 0 -0.05"
